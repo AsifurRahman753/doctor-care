@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DoctorCare</title>
+    <link
+      rel="shortcut icon"
+      href="./images/fav-icon.png"
+      type="image/x-icon"
+    />
+    <link href="./output.css" rel="stylesheet" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="font-primary relative">
+    <!-- header section -->
+    <header
+      id="header"
+      class="bg-brand-green-light fixed top-0 left-0 right-0 z-2"
+    >
+      <nav
+        class="container flex justify-between max-w-screen-xl mx-auto p-4 items-center bg-brand-green-light"
+      >
+        <!-- logo -->
+        <div class="text-2xl font-bold">
+          <a href="#">Doctor<span class="text-brand-green">Care</span></a>
+        </div>
+        <!-- menu items -->
+        <ul class="hidden md:flex space-x-8">
+          <li>
+            <a
+              href="#home"
+              class="hover:text-brand-green-hover transition-colors duration-200 ease-in-out text-brand-green"
+              >Início</a
+            >
+          </li>
+          <li>
+            <a
+              href="#services"
+              class="hover:text-brand-green-hover transition-colors duration-200 ease-in-out text-brand-green"
+              >Serviços</a
+            >
+          </li>
+          <li>
+            <a
+              href="#about"
+              class="hover:text-brand-green-hover transition-colors duration-200 ease-in-out text-brand-green"
+              >Sobre</a
+            >
+          </li>
+          <li>
+            <a
+              href="#contact"
+              class="hover:text-brand-green-hover transition-colors duration-200 ease-in-out text-brand-green"
+              >Depoimentos</a
+            >
+          </li>
+        </ul>
+        <!-- contact button -->
+        <div class="">
+          <a
+            href="#contact"
+            id="contact-btn"
+            class="border border-brand-green px-6 py-2.5 rounded-4xl text-brand-green hover:bg-brand-green hover:text-white transition-colors duration-200 ease-in-out hidden md:block"
+            >Agendar consulta</a
+          >
+        </div>
+
+        <!-- mobile nav button -->
+        <div class="md:hidden">
+          <button
+            id="mobile-menu-button"
+            class="navbar-burger flex items-center"
+          >
+            <img
+              src="./images/image.png"
+              alt="navbar-icon"
+              class="w-6 h-6 cursor-pointer"
+            />
+          </button>
+        </div>
+
+        <!-- mobile navbar after toggling nav button button -->
+        <div id="mobile-menu" class="relative hidden">
+          <!-- backdrop -->
+          <div
+            id="backdrop"
+            class="fixed bg-brand-green inset-0 opacity-25"
+          ></div>
+          <!-- main mobile menu -->
+          <nav class="bg-brand-green text-white fixed inset-0 max-w-sm p-5">
+            <!-- topbar -->
+            <div class="flex justify-between items-center">
+              <a href="#"
+                ><h1>Doctor<span class="font-bold">Care</span></h1></a
+              >
+              <button id="mobile-menu-close" class="cursor-pointer">
+                <img src="images/close-menu-icon.svg" class="h-6 w-6" />
+              </button>
+            </div>
+            <!-- mobile menu lists -->
+            <ul class="space-y-3 mt-5">
+              <li>
+                <a
+                  href="#"
+                  class="hover:text-brand-green-hover transition-colors duration-200 ease-in-out text-white"
+                  >Início</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#services"
+                  class="hover:text-brand-green-hover transition-colors duration-200 ease-in-out text-white"
+                  >Serviços</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#about"
+                  class="hover:text-brand-green-hover transition-colors duration-200 ease-in-out text-white"
+                  >Sobre</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#contact"
+                  class="hover:text-brand-green-hover transition-colors duration-200 ease-in-out text-white"
+                  >Depoimentos</a
+                >
+              </li>
+              <li class="mt-8">
+                <a
+                  href="#contact"
+                  id="contact-btn"
+                  class="border border-white px-6 py-2.5 rounded-4xl text-white transition-colors duration-200 ease-in-out hover:bg-brand-green-hover "
+                  >Agendar consulta</a
+                >
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </nav>
+    </header>
+    <!-- Hero Section -->
+    <section id="home" class="py-8 pt-18 bg-brand-green-light">
+      <div
+        class="container flex flex-col md:flex-row justify-between items-center max-w-screen-xl mx-auto p-4"
+      >
+        <!-- left items -->
+        <div class="md:w-2/3 w-full hero-content">
+          <h3 class="text-sm font-bold text-brand-green mb-4">
+            BOAS-VINDAS A DOCTORCARE 👋
+          </h3>
+          <h1 class="font-bold text-[52px] mb-6">
+            Assistência médica simplificada para todos
+          </h1>
+          <p class="text-gray-paragraph mb-6">
+            Os médicos da DoctorCare vão além dos sintomas para tratar a causa
+            raiz de sua doença e proporcionar uma cura a longo prazo.
+          </p>
+          <a href="#contact">
+            <button
+              class="text-white text-xl bg-brand-green px-6 py-3 rounded-4xl hover:bg-brand-green-hover cursor-pointer transition-colors duration-200 ease-in-out w-full md:w-[18rem] mb-8"
+            >
+              <i class="ri-whatsapp-line"></i>
+              Agende sua consulta
+            </button></a
+          >
+        </div>
+        <!-- right items -->
+        <div class="heroimage">
+          <img src="./images/hero.png" />
+        </div>
+      </div>
+    </section>
+    <!-- State section -->
+    <section
+      class="stats-section container max-w-7xl mx-auto bg-brand-beige md:-mt-18 -mt-5 z-1 relative rounded-3xl shadow-2xl"
+    >
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 p-18 md:py-4 lg:py-12">
+        <div
+          class="text-center space-y-2 border-b md:border-b-0 md:border-r border-gray-300 p-4"
+        >
+          <h1 class="font-bold text-5xl">+3.500</h1>
+          <p class="text-brand-green text-sm">Pacientes atendidos</p>
+        </div>
+        <div
+          class="text-center space-y-2 border-b md:border-b-0 md:border-r border-gray-300 p-4"
+        >
+          <h1 class="font-bold text-5xl">+15</h1>
+          <p class="text-brand-green text-sm">Especialistas disponíveis</p>
+        </div>
+        <div class="text-center space-y-2 p-4">
+          <h1 class="font-bold text-5xl">+10</h1>
+          <p class="text-brand-green text-sm">Anos no mercado</p>
+        </div>
+      </div>
+    </section>
+    <!-- Service section -->
+    <section id="services" class="service-content">
+      <div class="max-w-screen-xl mx-auto p-4 container">
+        <!-- texts -->
+        <div class="text-left md:text-center max-w-xl mx-auto p-8">
+          <h3 class="text-brand-green font-bold text-[14px] mb-8">SERVIÇOS</h3>
+          <h1 class="font-bold text-[40px]">
+            Como podemos ajudá-lo a se sentir melhor?
+          </h1>
+        </div>
+        <!-- service items container -->
+        <div id="service-container" class="grid md:grid-cols-3 gap-5">
+          <!-- Service items will be injected here by JavaScript -->
+        </div>
+      </div>
+    </section>
+
+    <!-- About section -->
+    <section class="py-8 bg-brand-bg-brand-green-light-02 about-section" id="about">
+      <div
+        class="flex flex-col md:flex-row gap-12 max-w-screen-xl mx-auto p-4 items-center"
+      >
+        <div class="w-full md:w-1/2">
+          <img src="./images/about.png" class="w-full" />
+        </div>
+        <div class="w-full md:w-1/2">
+          <h1 class="text-brand-green text-sm font-bold">SOBRE NÓS</h1>
+          <h1 class="text-[24px] lg:text-[40px] font-bold mb-5 sm:mb-0">
+            Entenda quem somos e por que existimos
+          </h1>
+          <p class="text-[12px] lg:text-[16px] text-gray-paragraph">
+            Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet
+            sint. Velit officia consequat duis enim. Amet minim mollit non
+            deserunt ullamco est sit aliqua dolor do amet sint. Velit officia
+            consequat duis enim. Amet minim mollit non deserunt ullamco est sit
+            aliqua dolor do amet sint. Velit officia consequat duis enim. Amet
+            minim mollit non deserunt ullamco est sit aliqua dolor do amet sint.
+            Velit officia consequat duis enim. Amet minim mollit non deserunt
+            ullamco est sit aliqua dolor do amet sint.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact-section -->
+    <section class="py-8 bg-brand-bg-brand-green-light-02 contact-content" id="contact">
+      <div
+        class="flex flex-col md:flex-row-reverse gap-12 max-w-screen-xl mx-auto p-4 items-center py-12"
+      >
+        <div class="w-full md:w-1/2">
+          <img src="./images/contact.png" class="w-full" />
+        </div>
+        <div class="w-full md:w-1/2 space-y-8">
+          <h1 class="text-[18px] md:text-[22px] lg:text-[40px] font-bold">
+            Entre em contato com a gente!
+          </h1>
+          <div class="space-y-4">
+            <p class="text-[16px] text-gray-500">
+              <i class="ri-map-pin-line text-brand-green"></i> R. Amauri Souza,
+              346
+            </p>
+            <p class="text-[16px] text-gray-500">
+              <i class="ri-mail-line text-brand-green"></i>
+              contato@doctorcare.com
+            </p>
+          </div>
+          <button
+            class="text-white text-xl bg-brand-green px-6 py-3 rounded-4xl hover:bg-brand-green-hover cursor-pointer transition-colors duration-200 ease-in-out w-full md:w-[18rem] mb-8"
+          >
+            <i class="ri-whatsapp-line"></i>
+            Agende sua consulta
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- footer -->
+    <footer class="bg-brand-green py-12 text-white footer">
+      <div
+        class="max-w-screen-xl mx-auto p-4 flex flex-col md:flex-row justify-between items-center"
+      >
+        <!-- texts -->
+        <div class="space-y-4">
+          <a href="#"
+            ><h1 class="text-4xl mb-4">
+              Doctor<span class="font-bold">Care</span>
+            </h1></a
+          >
+          <p class="text-sm">©2025 - DoctorCare.</p>
+          <p class="text-sm">Todos os direitos reservados.</p>
+        </div>
+        <!-- logos -->
+        <div class="text-white flex space-x-4 items-center mt-8 md:mt-0">
+          <a
+            href="www.instagram.com"
+            target="_blank"
+            class="hover:text-gray-paragraph text-2xl"
+            ><i class="ri-instagram-line"></i
+          ></a>
+          <a
+            href="www.facebook.com"
+            target="_blank"
+            class="hover:text-gray-paragraph text-2xl"
+            ><i class="ri-facebook-fill"></i
+          ></a>
+          <a
+            href="www.youtube.com"
+            target="_blank"
+            class="hover:text-gray-paragraph text-2xl"
+            ><i class="ri-youtube-line"></i
+          ></a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/service.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/scrollSpy.js"></script>
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script src="js/animation.js"></script> 
+  </body>
+</html>

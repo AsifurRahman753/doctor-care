@@ -1,0 +1,40 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap");
+
+@import "tailwindcss";
+
+@keyframes textAnimation {
+    0% {
+        opacity: 0;
+        transform: translateY(100px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@theme {
+  --color-brand-green: #00856f;
+  --color-brand-green-light: #dce9e2;
+  --color-brand-green-light-02: #f7f9f9;
+  --color-brand-beige: #fffaf1;
+  --color-brand-green-hover: #00453a;
+  --color-gray-headline: #061800;
+  --color-gray-paragraph: #384633;
+  /* --color-white: #3E3E3E; */
+
+  --font-primary: "DM Sans", "sans-serif";
+
+  --animate-textAnimation: textAnimation 1.2s ease-in-out;
+}
+
+
+
+html {
+  scroll-behavior: smooth;
+  /* animation: name duration timing-function delay iteration-count direction fill-mode; */
+}
+
+.active {
+  font-weight: bold;
+}
